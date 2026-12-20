@@ -1,0 +1,31 @@
+ON THE RECORD   /   Source register
+
+Original modeling, layouts, graphics and material work created for this game. The dish prints and vintage Bombay illustration use newly generated artwork. The storefronts, menus, brands and inspection cases are fictional.
+
+Poly Haven materials, models and HDRIs use CC0 1.0. https://polyhaven.com/license
+Geometry was placed, scaled or reduced for scene use. Materials were mapped, recolored or recompressed. Rough Linen also supplies the cloth pattern base.
+
+Asset credits
+Plastic Monobloc Chair 01  /  Kuutti Siitonen  /  https://polyhaven.com/a/plastic_monobloc_chair_01
+Wooden Spoon  /  Ronnie Barter  /  https://polyhaven.com/a/wooden_spoon
+Yellow Onion  /  Kuutti Siitonen  /  https://polyhaven.com/a/yellow_onion
+Food Ginger 01  /  Oliver Harries  /  https://polyhaven.com/a/food_ginger_01
+Food Lime 01  /  Oliver Harries  /  https://polyhaven.com/a/food_lime_01
+Brass Pot 01  /  Rico Cilliers  /  https://polyhaven.com/a/brass_pot_01
+Strawberry Chocolate Cake  /  Kuutti Siitonen  /  https://polyhaven.com/a/strawberry_chocolate_cake
+Carrot Cake  /  Greg Zaal, James Ray Cock  /  https://polyhaven.com/a/carrot_cake
+Dining Chair 02  /  James Ray Cock  /  https://polyhaven.com/a/dining_chair_02
+Rough Linen  /  colormass, Rico Cilliers  /  https://polyhaven.com/a/rough_linen
+Rosewood Veneer 02  /  Jenelle van Heerden  /  https://polyhaven.com/a/rosewood_veneer_02
+Corrugated Iron 02  /  Jenelle van Heerden, Sergej Majboroda  /  https://polyhaven.com/a/corrugated_iron_02
+Yellow Plaster 02  /  Rob Tuytel  /  https://polyhaven.com/a/yellow_plaster_02
+Worn Concrete Floor  /  Dimitrios Savva  /  https://polyhaven.com/a/worn_concrete_floor
+Marble 01  /  Rob Tuytel  /  https://polyhaven.com/a/marble_01
+Marble Mosaic Tiles  /  Amal Kumar  /  https://polyhaven.com/a/marble_mosaic_tiles
+Wood Table Worn  /  Dimitrios Savva, Rico Cilliers  /  https://polyhaven.com/a/wood_table_worn
+Green Metal Rust  /  Rob Tuytel  /  https://polyhaven.com/a/green_metal_rust
+Dark Paneled Wood  /  Dimitrios Savva  /  https://polyhaven.com/a/dark_paneled_wood
+Warm Restaurant  /  Greg Zaal, Jarod Guest  /  https://polyhaven.com/a/warm_restaurant
+Comfy Café  /  Sergej Majboroda  /  https://polyhaven.com/a/comfy_cafe
+
+Rasterized lettering uses DejaVu Sans, DejaVu Serif, DejaVu Sans Mono, Liberation Sans Narrow and Noto Sans Devanagari. The pack distributes rendered labels only.

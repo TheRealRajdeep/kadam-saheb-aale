@@ -1,0 +1,25 @@
+File,Width m,Height m,Depth m,Triangles incl repeats,Mesh nodes,File MB
+Scenes/mile-47-dhaba.glb,7.23,3.801,5.373,244542,132,21.68
+Scenes/station-road-cafe.glb,7.23,3.801,5.373,333329,123,28.47
+Scenes/inspection-station.glb,1.42,0.303,0.82,59880,41,7.03
+Field-kit/inspection-torch.glb,0.048,0.182,0.048,21156,8,2.79
+Field-kit/field-notes.glb,0.17,0.028,0.235,3150,7,2.11
+Field-kit/sample-case.glb,0.234,0.198,0.211,9690,12,1.66
+Kitchen/prep-board.glb,0.41,0.152,0.276,27897,6,3.89
+Kitchen/paneer-thali.glb,0.305,0.049,0.305,2400,2,1.3
+Kitchen/steel-jug.glb,0.217,0.233,0.164,10336,3,0.75
+Kitchen/steel-tumbler.glb,0.084,0.11,0.084,4160,1,0.55
+Kitchen/irani-chai.glb,0.168,0.077,0.168,2416,3,0.06
+Kitchen/soda-bottles.glb,0.404,0.228,0.068,2560,6,0.28
+Kitchen/spice-tins.glb,0.601,0.194,0.133,8896,7,1.1
+Kitchen/gas-range.glb,0.94,0.507,0.55,10532,7,2.06
+Kitchen/dry-store-sacks.glb,0.879,0.678,0.437,6684,5,2.69
+Kitchen/wash-station.glb,1.4,1.242,0.66,5940,6,1.57
+Kitchen/wall-clock.glb,0.46,0.46,0.085,1936,5,0.62
+Furniture/charpoy.glb,1.794,0.521,0.782,14856,4,2.86
+Furniture/bakery-display.glb,2.292,1.561,0.776,99144,13,8.97
+Furniture/dhaba-kitchen.glb,2.632,1.423,0.776,65813,32,8.35
+Furniture/dhaba-table.glb,1.12,0.989,0.684,23980,10,2.02
+Furniture/cafe-table.glb,0.963,0.991,0.931,25808,11,1.69
+Furniture/plastic-chair.glb,0.561,0.769,0.549,3356,1,0.91
+Furniture/cafe-chair.glb,0.387,0.868,0.514,12767,1,0.99

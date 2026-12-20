@@ -1,0 +1,13 @@
+ON THE RECORD    /    Restaurant and inspection kit
+
+Extract the ZIP once. Move the entire folder or copy individual GLB files into your project. Every GLB contains its own textures. Keep one copy of Credits.txt with the team.
+
+Scenes contains two dressed, open-front restaurant interiors and a tabletop inspection setup. The other folders contain the 21 reusable props and assemblies shown in Previews/Props.jpg. View the 3D files in Blender with File > Import > glTF 2.0, then switch to Material Preview. Use the Outliner to move objects named Prop_ inside the scene. The furnished rooms already contain copies of the furniture.
+
+For the browser team
+
+• Units are metres, Y up. The shop fronts face +Z. An exterior camera near (0, 1.65, 11) looking at (0, 1.60, 0) frames a shop. Use a neutral field of view near 42 degrees vertically for a landscape view.
+• Load one scene at a time using Three.js GLTFLoader. Use Lighting/warm_restaurant.hdr for the dhaba or Lighting/comfy_cafe.hdr for the café. Load the HDR as equirectangular environment lighting and use tone mapping. Add soft light above the counter and key light from the entrance. Metallic surfaces need reflections.
+• Each room is a compact art set. Select the Prop_ groups to relocate tables, sacks, counters and the sink. For individual pickups use the standalone GLBs. The torch lens points along local +Y. Attach the beam at 0.182 m along this axis.
+• The GLBs supply static geometry and materials. Add collision, triggers, timers, animated interactions, a flashlight beam and case-specific evidence in the game engine. The preview images use Blender Cycles with additional area lights.
+• Model-index.csv lists sizes, dimensions, triangles with repeated objects and mesh counts. Profile the actual game on the target laptop before committing to an FPS figure.

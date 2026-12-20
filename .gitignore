@@ -1,0 +1,13 @@
+# archives never belong in this repo
+*.zip
+*.7z
+*.rar
+node_modules/
+dist/
+.art/
+.cache/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.claude/
