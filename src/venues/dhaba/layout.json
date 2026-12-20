@@ -1,0 +1,893 @@
+{
+ "id": "dhaba",
+ "name": "Mile 47 Dhaba",
+ "spawn": {
+  "position": [
+   0.35,
+   0,
+   3.7
+  ],
+  "yaw": 0
+ },
+ "bounds": {
+  "min": [
+   -3.6,
+   0,
+   -5.8
+  ],
+  "max": [
+   3.6,
+   3.5,
+   4.4
+  ]
+ },
+ "doorway": [
+  -2.95,
+  -2
+ ],
+ "boh": {
+  "x": [
+   -3.17,
+   1.3
+  ],
+  "z": [
+   -5.9,
+   -2.68
+  ],
+  "height": 2.85
+ },
+ "colliders": [
+  {
+   "name": "wall-left",
+   "min": [
+    -3.6,
+    0,
+    -2.7
+   ],
+   "max": [
+    -3.13,
+    3.5,
+    0.75
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "wall-right",
+   "min": [
+    3.13,
+    0,
+    -2.7
+   ],
+   "max": [
+    3.6,
+    3.5,
+    0.75
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "back-wall-west",
+   "min": [
+    -3.6,
+    0,
+    -2.7
+   ],
+   "max": [
+    -2.95,
+    3.5,
+    -2.44
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "back-wall-east",
+   "min": [
+    -2,
+    0,
+    -2.7
+   ],
+   "max": [
+    3.6,
+    3.5,
+    -2.44
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "door-lintel",
+   "min": [
+    -2.95,
+    2.12,
+    -2.7
+   ],
+   "max": [
+    -2,
+    3.5,
+    -2.44
+   ],
+   "occlude": true
+  },
+  {
+   "name": "boh-left",
+   "min": [
+    -3.6,
+    0,
+    -6.2
+   ],
+   "max": [
+    -3.13,
+    3.5,
+    -2.7
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "boh-right",
+   "min": [
+    1.26,
+    0,
+    -6.2
+   ],
+   "max": [
+    1.7,
+    3.5,
+    -2.7
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "boh-far",
+   "min": [
+    -3.6,
+    0,
+    -6.3
+   ],
+   "max": [
+    1.7,
+    3.5,
+    -5.86
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "kitchen-counter",
+   "min": [
+    -2.03,
+    0,
+    -0.75
+   ],
+   "max": [
+    0.61,
+    0.92,
+    0.01
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "side-counter",
+   "min": [
+    1.57,
+    0,
+    -0.81
+   ],
+   "max": [
+    2.71,
+    0.92,
+    -0.12
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "range-table",
+   "min": [
+    -1.19,
+    0,
+    -2.46
+   ],
+   "max": [
+    1.19,
+    1,
+    -1.95
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "wash-station",
+   "min": [
+    1.59,
+    0,
+    -2.46
+   ],
+   "max": [
+    2.99,
+    0.9,
+    -1.74
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "dining-table",
+   "min": [
+    -2.24,
+    0,
+    1.04
+   ],
+   "max": [
+    -1.1,
+    0.76,
+    1.74
+   ],
+   "walk": true
+  },
+  {
+   "name": "chair-left",
+   "min": [
+    -2.8,
+    0,
+    1.24
+   ],
+   "max": [
+    -2.3,
+    0.76,
+    1.74
+   ],
+   "walk": true
+  },
+  {
+   "name": "chair-right",
+   "min": [
+    -1.1,
+    0,
+    1.22
+   ],
+   "max": [
+    -0.6,
+    0.76,
+    1.72
+   ],
+   "walk": true
+  },
+  {
+   "name": "charpoy",
+   "min": [
+    0.86,
+    0,
+    1.02
+   ],
+   "max": [
+    2.66,
+    0.5,
+    1.92
+   ],
+   "walk": true
+  },
+  {
+   "name": "prep-table",
+   "min": [
+    -1.4,
+    0,
+    -5.9
+   ],
+   "max": [
+    0.5,
+    0.9,
+    -5.17
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "fridge",
+   "min": [
+    0.56,
+    0,
+    -3.66
+   ],
+   "max": [
+    1.3,
+    1.75,
+    -2.94
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "nook-table",
+   "min": [
+    0.62,
+    0,
+    -4.62
+   ],
+   "max": [
+    1.3,
+    0.9,
+    -3.84
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "rack",
+   "min": [
+    -1.28,
+    0,
+    -3.2
+   ],
+   "max": [
+    -0.16,
+    1.8,
+    -2.7
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "sacks-west",
+   "min": [
+    -3.17,
+    0,
+    -5.15
+   ],
+   "max": [
+    -2.62,
+    0.68,
+    -4.15
+   ],
+   "walk": true
+  },
+  {
+   "name": "sacks-corner",
+   "min": [
+    0.66,
+    0,
+    -5.86
+   ],
+   "max": [
+    1.3,
+    0.68,
+    -4.86
+   ],
+   "walk": true
+  },
+  {
+   "name": "gas-cylinder",
+   "min": [
+    -3.17,
+    0,
+    -3.75
+   ],
+   "max": [
+    -2.8,
+    0.64,
+    -3.3
+   ],
+   "walk": true
+  }
+ ],
+ "anchors": [
+  {
+   "id": "dhaba.pest.store",
+   "key": "pest",
+   "location": "Dry store, west wall",
+   "position": [
+    -2.88,
+    0,
+    -4.65
+   ],
+   "yaw": 1.5708,
+   "target": [
+    0,
+    0.02,
+    0.02
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     0,
+     0.6,
+     1
+    ],
+    "lookAt": [
+     0,
+     0.06,
+     0
+    ]
+   }
+  },
+  {
+   "id": "dhaba.pest.corner",
+   "key": "pest",
+   "location": "Dry store, back corner",
+   "position": [
+    0.98,
+    0,
+    -5.36
+   ],
+   "yaw": -1.5708,
+   "target": [
+    0,
+    0.02,
+    0.02
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     0,
+     0.6,
+     1
+    ],
+    "lookAt": [
+     0,
+     0.06,
+     0
+    ]
+   }
+  },
+  {
+   "id": "dhaba.hands.sink",
+   "key": "hands",
+   "location": "Handwash sink, service area",
+   "position": [
+    2.29,
+    0,
+    -2.07
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    1,
+    0.05
+   ],
+   "targetRadius": 0.5,
+   "camera": {
+    "position": [
+     0.02,
+     1.5,
+     0.72
+    ],
+    "lookAt": [
+     0,
+     0.97,
+     -0.12
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "id": "dhaba.waste.exit",
+   "key": "waste",
+   "location": "Beside the back exit",
+   "position": [
+    -1.74,
+    0,
+    -5.5
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    0.5,
+    0
+   ],
+   "targetRadius": 0.42,
+   "camera": {
+    "position": [
+     0.12,
+     1.3,
+     0.95
+    ],
+    "lookAt": [
+     0,
+     0.38,
+     0.05
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "dhaba.waste.door",
+   "key": "waste",
+   "location": "Inside the kitchen door",
+   "position": [
+    -1.6,
+    0,
+    -3.06
+   ],
+   "yaw": 3.1416,
+   "target": [
+    0,
+    0.5,
+    0
+   ],
+   "targetRadius": 0.42,
+   "camera": {
+    "position": [
+     0.12,
+     1.3,
+     0.95
+    ],
+    "lookAt": [
+     0,
+     0.38,
+     0.05
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "dhaba.board.counter",
+   "key": "board",
+   "location": "Service counter, kitchen side",
+   "position": [
+    -0.2,
+    0.922,
+    -0.4
+   ],
+   "yaw": 3.1416,
+   "target": [
+    0,
+    0.06,
+    0
+   ],
+   "targetRadius": 0.36,
+   "camera": {
+    "position": [
+     0,
+     0.6,
+     0.5
+    ],
+    "lookAt": [
+     0,
+     0.06,
+     -0.06
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "dhaba.board.prep",
+   "key": "board",
+   "location": "Kitchen prep table",
+   "position": [
+    -0.92,
+    0.902,
+    -5.48
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    0.06,
+    0
+   ],
+   "targetRadius": 0.36,
+   "camera": {
+    "position": [
+     0,
+     0.6,
+     0.5
+    ],
+    "lookAt": [
+     0,
+     0.06,
+     -0.06
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "dhaba.storage.fridge",
+   "key": "storage",
+   "location": "Cold nook fridge",
+   "position": [
+    0.92,
+    0,
+    -3.3
+   ],
+   "yaw": -1.5708,
+   "target": [
+    0,
+    1,
+    0.2
+   ],
+   "targetRadius": 0.55,
+   "camera": {
+    "position": [
+     -0.06,
+     1.28,
+     1.02
+    ],
+    "lookAt": [
+     0,
+     0.84,
+     0
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "dhaba.date.counter",
+   "key": "date",
+   "location": "Service counter, kitchen side",
+   "position": [
+    0.41,
+    0.922,
+    -0.46
+   ],
+   "yaw": 3.1416,
+   "target": [
+    0,
+    0.1,
+    0.05
+   ],
+   "targetRadius": 0.24,
+   "camera": {
+    "position": [
+     0,
+     0.2,
+     0.46
+    ],
+    "lookAt": [
+     0,
+     0.1,
+     0.02
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "dhaba.date.rack",
+   "key": "date",
+   "location": "Kitchen rack",
+   "position": [
+    -0.72,
+    1.183,
+    -3.02
+   ],
+   "yaw": 3.1416,
+   "target": [
+    0,
+    0.1,
+    0.05
+   ],
+   "targetRadius": 0.24,
+   "camera": {
+    "position": [
+     0,
+     0.2,
+     0.46
+    ],
+    "lookAt": [
+     0,
+     0.1,
+     0.02
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "dhaba.water.counter",
+   "key": "water",
+   "location": "Side counter",
+   "position": [
+    2.34,
+    0.922,
+    -0.4
+   ],
+   "yaw": 0,
+   "target": [
+    -0.06,
+    0.11,
+    0.02
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.17,
+     0.42,
+     0.52
+    ],
+    "lookAt": [
+     -0.17,
+     0.07,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "dhaba.water.table",
+   "key": "water",
+   "location": "Dining table",
+   "position": [
+    -1.6,
+    0.757,
+    1.32
+   ],
+   "yaw": 0,
+   "target": [
+    -0.06,
+    0.11,
+    0.02
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.17,
+     0.42,
+     0.52
+    ],
+    "lookAt": [
+     -0.17,
+     0.07,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "dhaba.paneer.nook",
+   "key": "paneer",
+   "location": "Cold nook table",
+   "position": [
+    0.93,
+    0.902,
+    -4.16
+   ],
+   "yaw": -1.5708,
+   "target": [
+    -0.06,
+    0.04,
+    0
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.15,
+     0.44,
+     0.44
+    ],
+    "lookAt": [
+     -0.15,
+     0.03,
+     0.01
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "dhaba.paneer.prep",
+   "key": "paneer",
+   "location": "Kitchen prep table",
+   "position": [
+    0.2,
+    0.902,
+    -5.48
+   ],
+   "yaw": 0,
+   "target": [
+    -0.06,
+    0.04,
+    0
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.15,
+     0.44,
+     0.44
+    ],
+    "lookAt": [
+     -0.15,
+     0.03,
+     0.01
+    ],
+    "fov": 44
+   }
+  }
+ ],
+ "emitters": [
+  {
+   "id": "fridge",
+   "sound": "fridge-hum",
+   "position": [
+    0.95,
+    0.5,
+    -3.3
+   ],
+   "gain": 0.5,
+   "refDistance": 0.9,
+   "loop": true
+  },
+  {
+   "id": "burner",
+   "sound": "burner",
+   "position": [
+    -1.15,
+    1.1,
+    -0.4
+   ],
+   "gain": 0.28,
+   "refDistance": 0.8,
+   "loop": true
+  },
+  {
+   "id": "lid",
+   "sound": "lid-rattle",
+   "position": [
+    -1.4,
+    1.3,
+    -0.4
+   ],
+   "gain": 0.35,
+   "refDistance": 1,
+   "every": [
+    7,
+    15
+   ]
+  },
+  {
+   "id": "plates",
+   "sound": "steel-clink",
+   "position": [
+    -1.67,
+    0.9,
+    1.4
+   ],
+   "gain": 0.3,
+   "refDistance": 1.2,
+   "every": [
+    5,
+    12
+   ]
+  },
+  {
+   "id": "road",
+   "sound": "road",
+   "position": [
+    0,
+    1,
+    11
+   ],
+   "gain": 0.8,
+   "refDistance": 5,
+   "loop": true
+  },
+  {
+   "id": "truck",
+   "sound": "truck-pass",
+   "position": [
+    0,
+    1,
+    11
+   ],
+   "gain": 0.8,
+   "refDistance": 5,
+   "every": [
+    16,
+    34
+   ]
+  },
+  {
+   "id": "clock",
+   "sound": "clock-tick",
+   "position": [
+    0,
+    2.2,
+    -2.35
+   ],
+   "gain": 0.16,
+   "refDistance": 0.6,
+   "loop": true
+  }
+ ]
+}

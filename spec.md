@@ -1,4 +1,4 @@
-# On the Record
+# Kadam Saheb Aale!
 
 **Game specification · Hackathon edition · Desktop web**
 
@@ -6,7 +6,7 @@ You have three minutes to inspect a restaurant and thirty seconds to sign your r
 
 ## 1. What ships
 
-A single player walks through two **photorealistic, fully 3D** fictional Maharashtra restaurants as a state FDA Food Safety Officer. Play in a desktop or laptop browser with a keyboard and mouse. Open a link, click to start and complete a shift in seven timed minutes plus briefings and results. All gameplay runs locally in the tab.
+A single player, as Food Safety Officer **Vikram Kadam**, walks through two **photorealistic, fully 3D** fictional Maharashtra restaurants for the state FDA. Play in a desktop or laptop browser with a keyboard and mouse. Open a link, click to start and complete a shift in seven timed minutes plus briefings and results. All gameplay runs locally in the tab.
 
 | Committed for judging | After both venues pass review |
 | --- | --- |
@@ -27,22 +27,27 @@ A single player walks through two **photorealistic, fully 3D** fictional Maharas
 
 ### Opening conversations
 
-Keep the first-person view at the entrance or till. Let the player arrive in the middle of service. Give each off-camera speaker a named caption, one line at a time, over the restaurant sounds. Aim for 10–12 seconds per exchange. Keep captions readable on mute.
+Keep the first-person view at the entrance or till. Let the player arrive in the middle of service. Give each off-camera speaker a named caption, one line at a time, over the restaurant sounds. Aim for 12–16 seconds per exchange. Keep captions readable on mute.
 
 **Mile 47 Dhaba.** A truck pulls away. Steel plates clatter as the owner calls back to the kitchen, then turns to greet you.
 
 > **Owner:** Two more rotis for table four! Haan ji, dinner?  
-> **Officer:** Namaste. Food Safety. I’m here for an inspection.  
-> **Owner:** Achha. Raju, take the counter. I’ll show you around.
+> **Vikram Kadam:** Namaste. Food Safety. I’m here for an inspection.  
+> **Owner:** Achha. Raju, take the counter. I’ll show you around.  
+> **Vikram Kadam:** Licence first, please.  
+> **Owner:** Right here, saheb. Framed and everything.
 
 **Station Road Café.** A teaspoon taps the rim of a cup. The owner already has a hand on the till.
 
 > **Owner:** One chai, one bun maska?  
-> **Officer:** Food Safety. I’m here for an inspection.  
+> **Vikram Kadam:** Food Safety. I’m here for an inspection.  
 > **Owner:** Ah. So just the chai?  
-> **Officer:** Just the kitchen, thanks.
+> **Vikram Kadam:** Just the kitchen, thanks. After your licence.  
+> **Owner:** Older than my knees. Still valid.
 
-Show **Skip** from the first line. Clicking it or pressing Space ends the exchange and reveals **Start inspection**, just like the final line. Keep the clock, evidence interactions and pest cues idle until inspection starts. Use the same lines and delivery for every case in a venue, including clean visits and replays.
+**Licence check.** Every visit opens with Vikram asking for the food licence. The last line brings up a simulated licence card beside the shift date. The player compares the name and expiry, then stamps it **Verified**. Only the stamp unlocks **Start inspection**. The licence is always genuine and current, is never scored and carries no clue about the case.
+
+Show **Skip** from the first line. Clicking it or pressing Space ends the exchange and goes straight to the licence card, just like the final line. Keep the clock, evidence interactions and pest cues idle until inspection starts. Use the same lines and delivery for every case in a venue, including clean visits and replays.
 
 ### Input and time
 
@@ -155,7 +160,7 @@ Show current and proposed cumulative audit risk beside Accept. Resolve once afte
 
 **Human characters.** Use the [stylized cast concept](https://app.devin.ai/attachments/27063498-221e-439a-b497-b03aaf6cc2a6/On-the-Record-Stylized-Cast.png) as the reference. Keep adult proportions, soften facial shapes and use expressive eyes and brows. Match the lighting of each room. The opening conversations can use these portraits beside the speaker names while the camera stays in first person.
 
-- **Officer.** An attentive raised brow, tied-back hair, rolled blue cuffs, a black watch and a green notebook. Carry the cuffs and watch into first-person tool views.
+- **Officer Vikram Kadam.** [Portrait](assets/cast/vikram-kadam.png). One raised brow and a sideways look, swept dark hair, a trimmed moustache, a blue shirt with rolled cuffs, a navy lanyard, a black watch and a green notebook. He replaces the officer in the cast concept. Carry the cuffs and watch into first-person tool views.
 - **Mile 47 owner.** A broad smile, thick moustache, checked shirt and striped towel over one shoulder. He’s halfway through turning from the stove to welcome you.
 - **Station Road owner.** Swept silver hair, round glasses, a pressed ivory shirt and a cup of chai. A slight eyebrow lift sells “So just the chai?”
 

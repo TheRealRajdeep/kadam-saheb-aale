@@ -1,4 +1,4 @@
-# On the Record · Parallel build checklist
+# Kadam Saheb Aale! · Parallel build checklist
 
 Use this alongside [spec.md](https://app.devin.ai/attachments/e5a42897-6d11-4538-a4c4-42c3879ef78c/spec.md). The spec defines the game. This checklist assigns work to implementation agents. All boxes refer to future build work. Check a box only when the owner has supplied the stated evidence.
 
@@ -82,7 +82,7 @@ Freeze the public contract after the first fixture integrates. If it changes, A 
 ### G · Player interface and feedback
 
 - [ ] Make a ready screen, guided and randomized shift choices, controls, short standards card, simulated screening notice and loading or retry state. Start the clock only when control is available.
-- [ ] Stage both §2 opening conversations during briefing with speaker captions. E supplies the truck and steel plate sounds, F the teaspoon and cup. Show Skip from the first line and clear pending cues on skip or restart. Require a separate Start inspection click.
+- [ ] Stage both §2 opening conversations during briefing with speaker captions. E supplies the truck and steel plate sounds, F the teaspoon and cup. Show Skip from the first line and clear pending cues on skip or restart. End both on the licence card from §2: stamping it Verified unlocks a separate Start inspection click.
 - [ ] **G + H** review human character art against the §6 stylized cast. Check expressive faces, distinctive clothing and consistent first-person sleeves and watch wherever visible. Use the same greeting expressions for clean and violating cases. Apply the photographic quality checks to rooms and props.
 - [ ] Display clock, evidence count, reticle prompts, test progress, explicit results, captions, mute, pause cover and deadline warnings. Keep standards and evidence available on Tab. Check visual hierarchy at 1366 × 768.
 - [ ] Play the §3 pencil tick or test result sound once per newly saved evidence ID. Pair cues with text, caption nearby scratching and buzzing, and lower ambience under conversation, results and warnings.
@@ -102,7 +102,7 @@ A merges E and F independently after Gate 1. H checks the production build. Each
 
 | Done | Case | Expected result |
 | --- | --- | --- |
-| [ ] | Watch both openings on mute, then replay and skip by click or Space | Captions follow §2 for every case. No early pest cues, evidence or leftover lines. Both paths give the full 180 seconds once Start inspection captures the mouse. |
+| [ ] | Watch both openings on mute, then replay and skip by click or Space | Captions follow §2 for every case and end on the same valid licence card. Start inspection stays locked until it is stamped. No early pest cues, evidence or leftover lines. Both paths give the full 180 seconds once Start inspection captures the mouse. |
 | [ ] | Approach each fridge, turn away, open and close twice, walk behind a partition, pause and resume | Sound follows the fridge. Seal and fan match the door, walls muffle the hum and only one compressor loop resumes. Room sounds fade at reporting. |
 | [ ] | Record clean and failing visuals, run both outcomes of each test, cancel, time out mid-test and reopen saved results | Same pencil tick for either visual state. Two beeps for detection or one chime for clear results, once per completed test. No result cue on cancellation, interruption or repeat. Muting preserves text and clue captions. |
 | [ ] | Guided dhaba, all checked, cite pest, hands and water | 8/8, ₹11,000, follow-up, no offer |

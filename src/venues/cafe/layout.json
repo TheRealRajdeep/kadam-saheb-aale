@@ -1,0 +1,998 @@
+{
+ "id": "cafe",
+ "name": "Station Road Café",
+ "spawn": {
+  "position": [
+   0,
+   0,
+   3.7
+  ],
+  "yaw": 0
+ },
+ "bounds": {
+  "min": [
+   -3.6,
+   0,
+   -5.8
+  ],
+  "max": [
+   3.6,
+   3.5,
+   4.4
+  ]
+ },
+ "doorway": [
+  1.95,
+  2.9
+ ],
+ "boh": {
+  "x": [
+   -1.3,
+   3.17
+  ],
+  "z": [
+   -5.9,
+   -2.68
+  ],
+  "height": 2.95
+ },
+ "colliders": [
+  {
+   "name": "wall-left",
+   "min": [
+    -3.6,
+    0,
+    -2.7
+   ],
+   "max": [
+    -3.13,
+    3.5,
+    0.75
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "wall-right",
+   "min": [
+    3.13,
+    0,
+    -2.7
+   ],
+   "max": [
+    3.6,
+    3.5,
+    0.75
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "back-wall-west",
+   "min": [
+    -3.6,
+    0,
+    -2.7
+   ],
+   "max": [
+    1.95,
+    3.5,
+    -2.44
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "back-wall-east",
+   "min": [
+    2.9,
+    0,
+    -2.7
+   ],
+   "max": [
+    3.6,
+    3.5,
+    -2.44
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "door-lintel",
+   "min": [
+    1.95,
+    2.12,
+    -2.7
+   ],
+   "max": [
+    2.9,
+    3.5,
+    -2.44
+   ],
+   "occlude": true
+  },
+  {
+   "name": "boh-left",
+   "min": [
+    -1.7,
+    0,
+    -6.2
+   ],
+   "max": [
+    -1.26,
+    3.5,
+    -2.7
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "boh-right",
+   "min": [
+    3.13,
+    0,
+    -6.2
+   ],
+   "max": [
+    3.6,
+    3.5,
+    -2.7
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "boh-far",
+   "min": [
+    -1.7,
+    0,
+    -6.3
+   ],
+   "max": [
+    3.6,
+    3.5,
+    -5.86
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "pastry-counter",
+   "min": [
+    -0.73,
+    0,
+    -0.65
+   ],
+   "max": [
+    1.57,
+    0.92,
+    0.11
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "pastry-glass",
+   "min": [
+    -0.58,
+    0.92,
+    -0.58
+   ],
+   "max": [
+    1.07,
+    1.55,
+    0.04
+   ],
+   "occlude": true
+  },
+  {
+   "name": "till-counter",
+   "min": [
+    -2.13,
+    0,
+    -0.65
+   ],
+   "max": [
+    -0.97,
+    0.91,
+    0.07
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "kitchen-counter",
+   "min": [
+    -1.76,
+    0,
+    -2.46
+   ],
+   "max": [
+    0.88,
+    0.92,
+    -1.63
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "table-west",
+   "min": [
+    -2.24,
+    0,
+    1.18
+   ],
+   "max": [
+    -1.4,
+    0.76,
+    1.96
+   ],
+   "walk": true
+  },
+  {
+   "name": "table-east",
+   "min": [
+    1.53,
+    0,
+    1.28
+   ],
+   "max": [
+    2.37,
+    0.76,
+    2.06
+   ],
+   "walk": true
+  },
+  {
+   "name": "chair-1",
+   "min": [
+    -2.72,
+    0,
+    1.42
+   ],
+   "max": [
+    -2.28,
+    0.87,
+    1.86
+   ],
+   "walk": true
+  },
+  {
+   "name": "chair-2",
+   "min": [
+    -1.36,
+    0,
+    1.42
+   ],
+   "max": [
+    -0.92,
+    0.87,
+    1.86
+   ],
+   "walk": true
+  },
+  {
+   "name": "chair-3",
+   "min": [
+    1.05,
+    0,
+    1.42
+   ],
+   "max": [
+    1.49,
+    0.87,
+    1.86
+   ],
+   "walk": true
+  },
+  {
+   "name": "chair-4",
+   "min": [
+    2.41,
+    0,
+    1.42
+   ],
+   "max": [
+    2.85,
+    0.87,
+    1.86
+   ],
+   "walk": true
+  },
+  {
+   "name": "wash-station",
+   "min": [
+    2.5,
+    0,
+    -4.85
+   ],
+   "max": [
+    3.17,
+    0.9,
+    -3.45
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "cleaning-cabinet",
+   "min": [
+    2.62,
+    0,
+    -5.86
+   ],
+   "max": [
+    3.17,
+    0.85,
+    -4.95
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "prep-counter",
+   "min": [
+    -0.24,
+    0,
+    -5.9
+   ],
+   "max": [
+    1.92,
+    0.9,
+    -5.17
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "under-counter-fridge",
+   "min": [
+    -0.98,
+    0,
+    -5.9
+   ],
+   "max": [
+    -0.26,
+    0.9,
+    -5.17
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "flour-rack",
+   "min": [
+    -1.3,
+    0,
+    -4.66
+   ],
+   "max": [
+    -0.8,
+    1.8,
+    -3.54
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "near-rack",
+   "min": [
+    -1.1,
+    0,
+    -3.2
+   ],
+   "max": [
+    0,
+    1.8,
+    -2.7
+   ],
+   "walk": true,
+   "occlude": true
+  },
+  {
+   "name": "near-cabinet",
+   "min": [
+    0.14,
+    0,
+    -3.22
+   ],
+   "max": [
+    1.06,
+    0.85,
+    -2.7
+   ],
+   "walk": true,
+   "occlude": true
+  }
+ ],
+ "anchors": [
+  {
+   "id": "cafe.pest.rack",
+   "key": "pest",
+   "location": "Flour tins, west wall",
+   "position": [
+    -1.04,
+    0,
+    -4.1
+   ],
+   "yaw": 1.5708,
+   "target": [
+    0,
+    0.02,
+    0.1
+   ],
+   "targetRadius": 0.42,
+   "camera": {
+    "position": [
+     0,
+     0.5,
+     1.15
+    ],
+    "lookAt": [
+     0,
+     0.05,
+     0
+    ]
+   }
+  },
+  {
+   "id": "cafe.pest.near",
+   "key": "pest",
+   "location": "Flour tins, door side",
+   "position": [
+    -0.55,
+    0,
+    -2.96
+   ],
+   "yaw": 3.1416,
+   "target": [
+    0,
+    0.02,
+    0.1
+   ],
+   "targetRadius": 0.42,
+   "camera": {
+    "position": [
+     0,
+     0.5,
+     1.15
+    ],
+    "lookAt": [
+     0,
+     0.05,
+     0
+    ]
+   }
+  },
+  {
+   "id": "cafe.hands.sink",
+   "key": "hands",
+   "location": "Wash area sink",
+   "position": [
+    2.81,
+    0,
+    -4.15
+   ],
+   "yaw": -1.5708,
+   "target": [
+    0,
+    1,
+    0.05
+   ],
+   "targetRadius": 0.5,
+   "camera": {
+    "position": [
+     0.02,
+     1.5,
+     0.72
+    ],
+    "lookAt": [
+     0,
+     0.97,
+     -0.12
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "id": "cafe.waste.far",
+   "key": "waste",
+   "location": "End of the prep counter",
+   "position": [
+    2.22,
+    0,
+    -5.52
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    0.5,
+    0
+   ],
+   "targetRadius": 0.42,
+   "camera": {
+    "position": [
+     0.12,
+     1.3,
+     0.95
+    ],
+    "lookAt": [
+     0,
+     0.38,
+     0.05
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "cafe.waste.door",
+   "key": "waste",
+   "location": "Inside the kitchen door",
+   "position": [
+    1.45,
+    0,
+    -3.06
+   ],
+   "yaw": 3.1416,
+   "target": [
+    0,
+    0.5,
+    0
+   ],
+   "targetRadius": 0.42,
+   "camera": {
+    "position": [
+     0.12,
+     1.3,
+     0.95
+    ],
+    "lookAt": [
+     0,
+     0.38,
+     0.05
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "cafe.board.prep",
+   "key": "board",
+   "location": "Prep counter",
+   "position": [
+    0.2,
+    0.902,
+    -5.48
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    0.06,
+    0
+   ],
+   "targetRadius": 0.36,
+   "camera": {
+    "position": [
+     0,
+     0.6,
+     0.5
+    ],
+    "lookAt": [
+     0,
+     0.06,
+     -0.06
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "cafe.board.counter",
+   "key": "board",
+   "location": "Counter behind the pastry case",
+   "position": [
+    -0.02,
+    0.922,
+    -1.97
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    0.06,
+    0
+   ],
+   "targetRadius": 0.36,
+   "camera": {
+    "position": [
+     0,
+     0.6,
+     0.5
+    ],
+    "lookAt": [
+     0,
+     0.06,
+     -0.06
+    ],
+    "fov": 48
+   }
+  },
+  {
+   "id": "cafe.storage.fridge",
+   "key": "storage",
+   "location": "Under-counter fridge",
+   "position": [
+    -0.62,
+    0,
+    -5.53
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    0.48,
+    0.2
+   ],
+   "targetRadius": 0.42,
+   "camera": {
+    "position": [
+     -0.04,
+     0.82,
+     0.98
+    ],
+    "lookAt": [
+     0,
+     0.4,
+     0
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "cafe.date.prep",
+   "key": "date",
+   "location": "Prep counter",
+   "position": [
+    1.66,
+    0.902,
+    -5.44
+   ],
+   "yaw": 0,
+   "target": [
+    0,
+    0.1,
+    0.05
+   ],
+   "targetRadius": 0.24,
+   "camera": {
+    "position": [
+     0,
+     0.2,
+     0.46
+    ],
+    "lookAt": [
+     0,
+     0.1,
+     0.02
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "cafe.date.rack",
+   "key": "date",
+   "location": "Flour rack shelf",
+   "position": [
+    -1.06,
+    1.183,
+    -4.1
+   ],
+   "yaw": 1.5708,
+   "target": [
+    0,
+    0.1,
+    0.05
+   ],
+   "targetRadius": 0.24,
+   "camera": {
+    "position": [
+     0,
+     0.2,
+     0.46
+    ],
+    "lookAt": [
+     0,
+     0.1,
+     0.02
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "cafe.water.till",
+   "key": "water",
+   "location": "Till counter",
+   "position": [
+    -1.72,
+    0.912,
+    -0.16
+   ],
+   "yaw": 0,
+   "target": [
+    -0.06,
+    0.11,
+    0.02
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.17,
+     0.42,
+     0.52
+    ],
+    "lookAt": [
+     -0.17,
+     0.07,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "cafe.water.table",
+   "key": "water",
+   "location": "Dining table",
+   "position": [
+    -2.03,
+    0.765,
+    1.47
+   ],
+   "yaw": 0,
+   "target": [
+    -0.06,
+    0.11,
+    0.02
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.17,
+     0.42,
+     0.52
+    ],
+    "lookAt": [
+     -0.17,
+     0.07,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "cafe.paneer.prep",
+   "key": "paneer",
+   "location": "Prep counter",
+   "position": [
+    1.14,
+    0.902,
+    -5.48
+   ],
+   "yaw": 0,
+   "target": [
+    -0.06,
+    0.04,
+    0
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.15,
+     0.44,
+     0.44
+    ],
+    "lookAt": [
+     -0.15,
+     0.03,
+     0.01
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "cafe.paneer.counter",
+   "key": "paneer",
+   "location": "Counter behind the pastry case",
+   "position": [
+    0.68,
+    0.922,
+    -1.97
+   ],
+   "yaw": 0,
+   "target": [
+    -0.06,
+    0.04,
+    0
+   ],
+   "targetRadius": 0.3,
+   "camera": {
+    "position": [
+     -0.15,
+     0.44,
+     0.44
+    ],
+    "lookAt": [
+     -0.15,
+     0.03,
+     0.01
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "cafe.chemicals.wash",
+   "key": "chemicals",
+   "location": "Wash area cabinet",
+   "position": [
+    2.9,
+    0,
+    -5.4
+   ],
+   "yaw": -1.5708,
+   "target": [
+    0,
+    1,
+    0.1
+   ],
+   "targetRadius": 0.55,
+   "camera": {
+    "position": [
+     0,
+     1.4,
+     1.12
+    ],
+    "lookAt": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "cafe.chemicals.near",
+   "key": "chemicals",
+   "location": "Cabinet, door side",
+   "position": [
+    0.6,
+    0,
+    -2.97
+   ],
+   "yaw": 3.1416,
+   "target": [
+    0,
+    1,
+    0.1
+   ],
+   "targetRadius": 0.55,
+   "camera": {
+    "position": [
+     0,
+     1.4,
+     1.12
+    ],
+    "lookAt": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 50
+   }
+  },
+  {
+   "id": "cafe.display.case",
+   "key": "display",
+   "location": "Pastry counter",
+   "position": [
+    0.42,
+    0,
+    -0.27
+   ],
+   "yaw": 0,
+   "target": [
+    0.45,
+    1.1,
+    0.15
+   ],
+   "targetRadius": 0.8,
+   "camera": {
+    "position": [
+     0.5,
+     1.5,
+     1.15
+    ],
+    "lookAt": [
+     0.42,
+     1.05,
+     0.05
+    ],
+    "fov": 48
+   }
+  }
+ ],
+ "emitters": [
+  {
+   "id": "fridge",
+   "sound": "fridge-hum",
+   "position": [
+    -0.62,
+    0.4,
+    -5.5
+   ],
+   "gain": 0.5,
+   "refDistance": 0.9,
+   "loop": true
+  },
+  {
+   "id": "burner",
+   "sound": "burner",
+   "position": [
+    -0.9,
+    1.1,
+    -2
+   ],
+   "gain": 0.28,
+   "refDistance": 0.8,
+   "loop": true
+  },
+  {
+   "id": "spoon",
+   "sound": "teaspoon",
+   "position": [
+    1.95,
+    0.85,
+    1.6
+   ],
+   "gain": 0.3,
+   "refDistance": 1.1,
+   "every": [
+    6,
+    13
+   ]
+  },
+  {
+   "id": "bottles",
+   "sound": "bottle-clink",
+   "position": [
+    -1.2,
+    1.1,
+    -0.4
+   ],
+   "gain": 0.28,
+   "refDistance": 1,
+   "every": [
+    9,
+    18
+   ]
+  },
+  {
+   "id": "street",
+   "sound": "street",
+   "position": [
+    0,
+    1.5,
+    10
+   ],
+   "gain": 0.55,
+   "refDistance": 5,
+   "loop": true
+  },
+  {
+   "id": "clock",
+   "sound": "clock-tick",
+   "position": [
+    0,
+    2.2,
+    -2.35
+   ],
+   "gain": 0.2,
+   "refDistance": 0.7,
+   "loop": true
+  }
+ ]
+}
