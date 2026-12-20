@@ -45,10 +45,14 @@ Freeze the public contract after the first fixture integrates. If it changes, A 
 
 ### B · Rules and evidence
 
-- [ ] Implement the phase sequence in spec §2 with one monotonic clock. Freeze remaining time on pause, resolve due checks before the evidence lock and reject late clicks. Keep active evidence and filed snapshots immutable across transitions.
-- [ ] Implement both guided cases and seeded replay from §4. Generate separate streams for venue state, placement and offer eligibility. Supply a controllable audit draw for tests. Verify replay never changes a case on reinspection.
-- [ ] Implement single-record checks, cancellation, no duplicate scoring and the §5 citation rules. Separate penalties from officer cash. Apply the follow-up threshold once per venue.
-- [ ] Implement offer eligibility, target order, one payment per venue, locked suppression, cumulative risk, dismissal and alternative endings. Run every numerical example below as a unit test.
+- [x] Implement the phase sequence in spec §2 with one monotonic clock. Freeze remaining time on pause, resolve due checks before the evidence lock and reject late clicks. Keep active evidence and filed snapshots immutable across transitions.
+  - _Evidence: src/rules/rules.test.ts, 26 passing (npm test)_
+- [x] Implement both guided cases and seeded replay from §4. Generate separate streams for venue state, placement and offer eligibility. Supply a controllable audit draw for tests. Verify replay never changes a case on reinspection.
+  - _Evidence: src/rules/rules.test.ts, 26 passing (npm test)_
+- [x] Implement single-record checks, cancellation, no duplicate scoring and the §5 citation rules. Separate penalties from officer cash. Apply the follow-up threshold once per venue.
+  - _Evidence: src/rules/rules.test.ts, 26 passing (npm test)_
+- [x] Implement offer eligibility, target order, one payment per venue, locked suppression, cumulative risk, dismissal and alternative endings. Run every numerical example below as a unit test.
+  - _Evidence: src/rules/rules.test.ts, 26 passing (npm test)_
 
 ### C · First-person controls and browser rendering
 
