@@ -56,6 +56,16 @@ export class Rat {
   get position(): THREE.Vector3 { return this.object.position; }
   get moving(): boolean { return this.mode === 'run'; }
 
+  /** Each copy owns a skeleton with its own bone texture. */
+  dispose(): void {
+    this.body.traverse((o) => {
+      const mesh = o as THREE.SkinnedMesh;
+      if (!mesh.isMesh) return;
+      mesh.skeleton?.dispose();
+      (mesh.material as THREE.Material).dispose();
+    });
+  }
+
   private angleTo([x, z]: [number, number]): number { return Math.atan2(x - this.x, z - this.z); }
 
   update(dt: number): void {

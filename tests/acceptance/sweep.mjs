@@ -1,4 +1,4 @@
-// Every authored evidence position, in both states, must be reachable and readable. node tests/acceptance/sweep.mjs [dhaba|cafe]
+// Every authored evidence position, in both states, must be reachable and readable. node tests/acceptance/sweep.mjs [dhaba|cafe|all] [station key]
 import { mkdirSync } from 'node:fs';
 import { face, open } from './browser.mjs';
 mkdirSync('.art/shots/sweep', { recursive: true });
@@ -9,7 +9,7 @@ try {
   await page.click('[data-act=guided]');
   await page.waitForSelector('[data-act=walk-in]:not([disabled])', { timeout: 180000 });
   await page.evaluate(() => { document.querySelector('#ui').style.display = 'none'; });
-  for (const venue of process.argv[2] ? [process.argv[2]] : ['dhaba', 'cafe']) {
+  for (const venue of process.argv[2] && process.argv[2] !== 'all' ? [process.argv[2]] : ['dhaba', 'cafe']) {
     for (const [pick, state] of [[0, 'violation'], [1, 'violation'], [1, 'clear']]) {
       const keys = await page.evaluate(async ([venue, pick, state]) => {
         const { world } = window.__game;
@@ -20,6 +20,7 @@ try {
         return stations;
       }, [venue, pick, state]);
       for (const { key, anchorId } of keys) {
+        if (process.argv[3] && key !== process.argv[3]) continue;
         total += 1;
         if (key === 'storage') await page.evaluate(() => { const s = window.__game.world.debug.stations.find((q) => q.key === 'storage'); if (!s.doorOpen) s.toggleDoor(); });
         const r = await face(page, key, { crouch: key === 'pest' });

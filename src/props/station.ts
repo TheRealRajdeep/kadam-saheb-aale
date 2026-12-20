@@ -132,6 +132,7 @@ export class Station {
     const z = rack ? -0.17 : -0.2;
     const rat = new Rat(source, this.env.probe, { from: [-0.4, z], to: [0.44, z], pauseAt: 0.46 }, this.env.random);
     this.group.add(rat.object);
+    this.owned.push(rat);
     rat.onMove = () => {
       this.env.cue('rat-scurry', rat.position.clone(), 0.9);
       this.env.caption('scratch', 'Scratching nearby');
