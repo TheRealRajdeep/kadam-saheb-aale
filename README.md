@@ -2,7 +2,7 @@
 
 A first-person food safety inspection game for desktop Chrome and Edge. You are Officer Vikram Kadam: three minutes to inspect each of two Maharashtra restaurants, thirty seconds to sign the report, and an owner who would rather one finding stayed out of it.
 
-![Title screen: Vikram Kadam holds a green notebook beside the Guided Shift and New Shift buttons](docs/images/title.jpg)
+![Main menu: Vikram Kadam shines a torch on a rat at the flour sacks while the dhaba owner smiles nervously behind the stove](docs/images/title.jpg)
 
 | | |
 | --- | --- |
@@ -34,6 +34,9 @@ They drive real Edge against the dev server.
 node tests/acceptance/guided.mjs    # plays the full Guided Shift and checks the spec's numbers
 node tests/acceptance/edge.mjs      # bribe, pause, cancelled checks, timeout
 node tests/acceptance/sweep.mjs     # every evidence position in both states
+node tests/acceptance/menu.mjs      # main menu and six window sizes
+node tests/acceptance/walk.mjs      # real mouse capture and both routes on the keyboard
+node tests/acceptance/restarts.mjs  # no leaks across three restarts
 node tests/acceptance/perf.mjs      # frame timing on a fixed route
 ```
 

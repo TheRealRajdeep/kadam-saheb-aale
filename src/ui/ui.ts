@@ -88,11 +88,18 @@ export class UI {
     this.el.mute!.addEventListener('click', () => this.toggleMute());
     addEventListener('keydown', (e) => {
       if (e.code === 'KeyM' && !e.repeat) this.toggleMute();
+      if (this.screen.classList.contains('title')) this.menuKeys(e);
       if (e.code === 'Space' && this.talking) {
         e.preventDefault();
         this.endTalk();
       }
     });
+    for (const type of ['pointerover', 'focusin'] as const) {
+      this.screen.addEventListener(type, (e) => {
+        const b = (e.target as HTMLElement).closest<HTMLElement>('.menu button');
+        if (b && !b.classList.contains('on')) this.pick(b);
+      });
+    }
     this.screen.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest<HTMLElement>('[data-act]');
       if (b && !(b as HTMLButtonElement).disabled) this.act(b.dataset.act!, b.dataset.key as StationKey | undefined);
@@ -112,6 +119,8 @@ export class UI {
     switch (name) {
       case 'guided': return h.begin('guided');
       case 'new': return h.begin('new');
+      case 'howto': return this.guide(true);
+      case 'menu': return this.guide(false);
       case 'walk-in': return h.walkIn();
       case 'skip': return this.endTalk();
       case 'stamp': return this.stamp();
@@ -143,26 +152,77 @@ export class UI {
 
   ready(): void {
     this.hud.hidden = true;
-    this.show('title', `
-      <img class="hero" src="${asset('ui/vikram-full.webp')}" alt="${OFFICER}, Food Safety Officer, holding a green notebook">
-      <div class="lead">
-        <p class="mr" lang="mr">कदम साहेब आले!</p>
-        <h1>Kadam Saheb<br>Aale!</h1>
-        <p class="pitch">You are ${OFFICER}, Food Safety Officer. Three minutes to inspect each restaurant, thirty seconds to sign the report. What makes it onto the record?</p>
-        <div class="choices">
-          <button class="primary" data-act="guided" type="button"><b>Guided Shift</b><span>The same two cases every time</span></button>
-          <button data-act="new" type="button"><b>New Shift</b><span>Fresh cases. Clean visits happen</span></button>
-        </div>
-        <div class="cards">
-          <section><h2>Controls</h2><dl class="controls">${CONTROLS.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>
-          <section><h2>The audit</h2>
-            <p>Owners may offer ${rupees(RULES.offerAmount)} to leave one finding out. Each time you accept, the chance of being caught rises: ${RULES.auditRisk.map(pct).join(', then ')}. One audit at the end of the shift decides.</p>
-            <p class="small">Old furniture is not a violation. Simulated screening and penalties. All venues and cases are fictional.</p>
-            <button class="link" data-act="quality" type="button">${this.qualityLabel()}</button>
-            <a href="${asset('credits.txt')}" target="_blank" rel="noopener">Credits</a>
-          </section>
-        </div>
-      </div>`);
+    const item = (act: string, label: string, note: string) => `<li><button data-act="${act}" data-note="${esc(note)}" type="button">${label}</button></li>`;
+    this.show('title intro', `
+      <div class="stage" aria-hidden="true">
+        <img src="${asset('ui/menu.webp')}" alt="">
+        <i class="glow lamp-a"></i><i class="glow lamp-b"></i><i class="glow torch"></i>
+      </div>
+      <svg class="defs" aria-hidden="true"><filter id="worn" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency=".07 .11" numOctaves="3" seed="47" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2.5" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+        <feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 14 0 -3.7" result="chips"/>
+        <feComposite in="rough" in2="chips" operator="in"/></filter></svg>
+      <div class="sign">
+        <h1>Kadam<br>Saheb<br>Aale!</h1>
+        <p lang="mr">कदम साहेब आले!</p>
+      </div>
+      <nav class="menu" aria-label="Main menu">
+        <ul>
+          ${item('guided', 'Guided Shift', 'The same two restaurants, the same evidence. Start here.')}
+          ${item('new', 'New Shift', 'Fresh cases every time. Some kitchens are clean.')}
+          ${item('howto', 'How to play', 'Controls, the report and the audit.')}
+        </ul>
+        <p class="note" aria-live="polite"></p>
+      </nav>
+      <section class="guide" aria-label="How to play" hidden>
+        <button class="back" data-act="menu" type="button">Back <kbd>Esc</kbd></button>
+        <h2>How to play</h2>
+        <p class="pitch">You are ${OFFICER}, Food Safety Officer. Check the owner’s licence, search the place, then sign a report you can stand behind.</p>
+        <ol class="beats">
+          <li><b>3 minutes</b> to inspect. Mile 47 Dhaba has ${VENUE_STATIONS.dhaba.length} checks, Station Road Café has ${VENUE_STATIONS.cafe.length}.</li>
+          <li><b>30 seconds</b> to report. Cite only what breaks a standard. Old furniture is not a violation.</li>
+          <li><b>One audit</b> at the end of the shift. Owners may offer ${rupees(RULES.offerAmount)} to leave a finding out. Take it once and you risk a ${pct(RULES.auditRisk[1])} chance of being caught, twice and it is ${pct(RULES.auditRisk[2])}.</li>
+        </ol>
+        <dl class="controls">${CONTROLS.map(([k, v]) => `<div><dt><kbd>${k}</kbd></dt><dd>${v}</dd></div>`).join('')}</dl>
+        <p class="small">Simulated screening and penalties. All venues and cases are fictional.</p>
+        <p class="extras"><button class="link" data-act="quality" type="button">${this.qualityLabel()}</button>
+          <a href="${asset('credits.txt')}" target="_blank" rel="noopener">Credits</a></p>
+      </section>`);
+    this.pick(this.screen.querySelector<HTMLElement>('[data-act=guided]')!);
+  }
+
+  /** Highlights one menu entry. Mouse, Tab and arrow keys all land here. */
+  private pick(button: HTMLElement): void {
+    this.screen.querySelectorAll('.menu button').forEach((b) => b.classList.toggle('on', b === button));
+    if (document.activeElement !== button) button.focus({ preventScroll: true });
+    const note = this.screen.querySelector('.note');
+    if (note) note.textContent = button.dataset.note ?? '';
+  }
+
+  private guide(open: boolean): void {
+    const page = this.screen.querySelector<HTMLElement>('.guide');
+    const menu = this.screen.querySelector<HTMLElement>('.menu');
+    if (!page || !menu || page.hidden === !open) return;
+    // The lights-on entrance plays once, not every time the page closes.
+    this.screen.classList.remove('intro');
+    page.hidden = !open;
+    menu.hidden = open;
+    this.screen.classList.toggle('reading', open);
+    this.hooks.sound(open ? 'page' : 'notebook-close', 0.5);
+    if (open) page.querySelector<HTMLElement>('.back')!.focus();
+    else this.pick(menu.querySelector<HTMLElement>('[data-act=howto]')!);
+  }
+
+  private menuKeys(e: KeyboardEvent): void {
+    if (e.code === 'Escape') return this.guide(false);
+    const step = { ArrowDown: 1, ArrowUp: -1 }[e.code];
+    const menu = this.screen.querySelector<HTMLElement>('.menu');
+    if (!step || !menu || menu.hidden) return;
+    e.preventDefault();
+    const all = [...menu.querySelectorAll<HTMLElement>('button')];
+    const at = all.findIndex((b) => b.classList.contains('on'));
+    this.pick(all[(at + step + all.length) % all.length]!);
   }
 
   assignment(venue: VenueId): void {

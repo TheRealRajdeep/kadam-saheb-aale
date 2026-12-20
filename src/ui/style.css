@@ -40,12 +40,10 @@ button.link { border: 0; padding: 6px 0; text-decoration: underline; text-underl
 .paper > header p { color: var(--soft); }
 .paper > footer { display: flex; align-items: center; gap: 16px; margin-top: 14px; }
 
-.title, .audit { background: linear-gradient(90deg, #10211d 0 46%, #10211dd9 60%, #10211d40), var(--night); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 34vw); align-items: center; }
-.title .hero, .audit .hero { grid-column: 2; grid-row: 1; width: 100%; height: 100vh; object-fit: cover; object-position: 50% 12%; mask-image: linear-gradient(90deg, transparent, #000 26%); }
+.audit { background: linear-gradient(90deg, #10211d 0 46%, #10211dd9 60%, #10211d40), var(--night); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 34vw); align-items: center; }
+.audit .hero { grid-column: 2; grid-row: 1; width: 100%; height: 100vh; object-fit: cover; object-position: 50% 12%; mask-image: linear-gradient(90deg, transparent, #000 26%); }
 .audit.dismissed .hero { filter: grayscale(.85) brightness(.62); }
 .lead { grid-column: 1; grid-row: 1; padding: 24px 24px 24px clamp(28px, 5vw, 84px); max-width: 880px; }
-.mr { font: 700 25px/1.2 Mukta; color: var(--marigold); }
-.title h1 { font-size: clamp(50px, 6.6vw, 92px); line-height: .92; letter-spacing: -.015em; margin: 4px 0 14px; }
 .audit h1 { font-size: clamp(48px, 6vw, 84px); margin: 2px 0 10px; }
 .audit.clean-record h1 { color: #8fe0b5; }
 .audit.dismissed h1 { color: #ff9a80; }
@@ -56,13 +54,52 @@ button.link { border: 0; padding: 6px 0; text-decoration: underline; text-underl
 .choices b { display: block; font: 600 21px/1.15 Eczar; }
 .choices span { font-size: 14px; font-weight: 400; }
 .choices button:not(.primary):hover { background: #ffffff14; }
-.cards { display: grid; grid-template-columns: 1.15fr 1fr; gap: 34px; border-top: 1px solid #ffffff2e; padding-top: 14px; }
-.cards h2 { color: var(--marigold); margin-bottom: 6px; }
-.cards p { font-size: 15px; margin-bottom: 8px; }
-.cards a { color: inherit; margin-left: 18px; text-underline-offset: 3px; }
-.controls { columns: 2; column-gap: 24px; font-size: 14.5px; }
-.controls div { display: flex; gap: 8px; padding: 2px 0; break-inside: avoid; }
-.controls dt { font-weight: 700; min-width: 62px; }
+
+/* ---------- main menu ----------
+   The art is 16:9 and pinned to the right edge, so Vikram survives narrow windows.
+   --w is its drawn width. The sign and menu hang from the green wall at 20.4% of it. */
+.title { --w: max(100vw, calc(100vh * 1.7778)); --wall: max(28px, calc(100vw - var(--w) + var(--w) * .204)); overflow: hidden; background: #0b1512; }
+.stage { position: absolute; right: 0; top: calc((100vh - var(--w) * .5625) * .4); width: var(--w); aspect-ratio: 2576 / 1449; }
+.intro .stage { animation: lights-on 1.2s linear both; }
+.intro .sign { animation: arrive .6s .75s cubic-bezier(.16, 1, .3, 1) both; }
+.intro .menu { animation: arrive .6s .9s cubic-bezier(.16, 1, .3, 1) both; }
+.stage img { width: 100%; height: 100%; display: block; }
+.stage::after { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 62% at 16% 100%, #0a1411e0 18%, #0a14118c 50%, transparent 100%), linear-gradient(90deg, #0a14114d, transparent 26%); }
+.glow { position: absolute; border-radius: 50%; mix-blend-mode: screen; translate: -50% -50%; }
+.lamp-a { left: 61.7%; top: 21.5%; width: 26%; aspect-ratio: 1; background: radial-gradient(circle, #ffd58a52, transparent 66%); animation: flicker 7s -2s infinite; }
+.lamp-b { left: 90.2%; top: 10.5%; width: 30%; aspect-ratio: 1; background: radial-gradient(circle, #ffd58a47, transparent 66%); animation: flicker 9s infinite; }
+.torch { left: 62%; top: 72%; width: 22%; aspect-ratio: 1.5; background: radial-gradient(closest-side, #fff2c93d, transparent); animation: flicker 11s -5s infinite; }
+.defs { position: absolute; width: 0; height: 0; }
+
+.sign { position: absolute; left: var(--wall); top: 21.5vh; color: #f5ead0; }
+.sign h1 { filter: url(#worn); font: 700 min(calc(var(--w) * .066), 13vh)/.83 Eczar; letter-spacing: -.025em; text-shadow: .022em .022em 0 var(--brick), .045em .045em 0 var(--brick), .066em .066em 0 #7c2012; }
+.sign p { font: 700 min(calc(var(--w) * .0225), 4.2vh)/1.2 Mukta; color: var(--marigold); margin-top: .5em; text-shadow: 0 2px 5px #0a1411; }
+
+.menu { position: absolute; left: var(--wall); bottom: 5.5vh; width: min(420px, calc(100vw - var(--wall) - 20px)); }
+.menu button { position: relative; border: 0; border-radius: 0; padding: .16em .7em .02em .5em; margin-left: -.5em; font: 600 clamp(25px, 4.35vh, 44px)/1.2 Eczar; color: #f5ead0; text-shadow: 0 1px 6px #0a1411; outline: none; transition: transform .28s cubic-bezier(.16, 1, .3, 1); }
+.menu button::before { content: ''; position: absolute; z-index: -1; inset: .08em 0 .06em; background: var(--brick); filter: url(#worn); transform: scaleX(0); transform-origin: 0 50%; transition: transform .28s cubic-bezier(.16, 1, .3, 1); }
+.menu button.on { transform: translateX(.22em); text-shadow: none; }
+.menu button.on::before { transform: none; }
+.menu .note { min-height: 2.8em; margin-top: 8px; font-size: clamp(15px, 2.1vh, 19px); max-width: 34ch; text-shadow: 0 1px 5px #0a1411; }
+
+.title.reading .sign { opacity: 0; transition: opacity .15s; }
+.guide { position: absolute; left: clamp(20px, 4vw, 72px); top: 50%; transform: translateY(-50%); width: min(620px, calc(100vw - 40px)); max-height: calc(100vh - 40px); overflow: auto; background: var(--paper); color: var(--ink); padding: 24px 32px 18px 40px; box-shadow: -14px 0 0 #24503f, 0 24px 70px #000b; animation: open-page .32s cubic-bezier(.16, 1, .3, 1); }
+.guide h2 { font-size: 36px; }
+.guide .pitch { font-size: 17px; margin: 4px 0 12px; }
+.guide .back { float: right; font-size: 15px; padding: 6px 10px; }
+.beats li { padding: 7px 0; border-top: 1px solid var(--rule); font-size: 15.5px; }
+.beats b { font: 600 18px/1 Eczar; color: var(--brick); }
+.controls { columns: 2; column-gap: 28px; font-size: 15px; border-top: 2px solid var(--ink); padding-top: 10px; margin: 4px 0 8px; }
+.controls div { display: grid; grid-template-columns: 122px 1fr; padding: 4.5px 0; break-inside: avoid; align-items: center; }
+.controls kbd { display: inline-block; background: #fffaf0; }
+.extras { display: flex; gap: 24px; align-items: baseline; font-size: 15px; }
+.extras a { color: inherit; text-underline-offset: 3px; }
+
+/* The tube lights stutter on as the officer walks in. */
+@keyframes lights-on { 0%, 12% { filter: brightness(.12) saturate(.5); } 16%, 20% { filter: brightness(.85); } 24%, 40% { filter: brightness(.2) saturate(.6); } 44%, 48% { filter: brightness(1.12); } 54% { filter: brightness(.5); } 62%, 100% { filter: none; } }
+@keyframes flicker { 0%, 41%, 45%, 78%, 100% { opacity: 1; } 43% { opacity: .35; } 60% { opacity: .78; } 80% { opacity: .55; } 81% { opacity: .95; } }
+@keyframes arrive { from { opacity: 0; transform: translateY(10px); } }
+@keyframes open-page { from { opacity: 0; transform: translate(-24px, -50%); } }
 
 .assign, .licence, .review, .report, .fatal { display: grid; place-items: center; padding: 18px; }
 .assign { background: var(--night) radial-gradient(90vw 70vh at 50% 0, #24503f, transparent); }
@@ -205,11 +242,11 @@ svg text { font: 700 .33px Mukta; fill: #fff; text-anchor: middle; } svg .door {
 .review footer { justify-content: flex-end; }
 
 @media (max-height: 800px) {
-  .title h1 { font-size: 66px; } .choices { margin: 14px 0; } .pitch { font-size: 17.5px; }
+  .choices { margin: 14px 0; } .pitch { font-size: 17.5px; }
   .row { min-height: 42px; padding: 4px; }
 }
 @media (max-width: 900px) {
-  .title, .audit { grid-template-columns: 1fr; } .hero { display: none; }
-  .cards, .split, .desk.with-offer { grid-template-columns: 1fr; }
+  .audit { grid-template-columns: 1fr; } .hero { display: none; }
+  .split, .desk.with-offer { grid-template-columns: 1fr; }
 }
-@media (prefers-reduced-motion: reduce) { .offer { animation: none; } button { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .offer, .stage, .glow, .sign, .menu, .guide { animation: none; } button, .menu button, .menu button::before { transition: none; } }

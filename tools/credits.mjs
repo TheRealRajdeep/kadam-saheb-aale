@@ -9,6 +9,7 @@ writeFileSync('public/credits.txt', `KADAM SAHEB AALE!   /   Source register
 Original code, kitchens, evidence props, signage, labels and lighting bakes were made for this game.
 Every sound is synthesised by tools/audio.py. No recordings were used.
 Character portraits were supplied by the project owner.
+The main menu illustration was generated with Google Gemini for this game.
 
 Added Poly Haven models, CC0 1.0 (https://polyhaven.com/license). Reduced, rescaled, recombined and recompressed. The rat was rigged for this game.
 ${lines.join('\n')}
