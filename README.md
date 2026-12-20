@@ -2,6 +2,17 @@
 
 A first-person food safety inspection game for desktop Chrome and Edge. You are Officer Vikram Kadam: three minutes to inspect each of two Maharashtra restaurants, thirty seconds to sign the report, and an owner who would rather one finding stayed out of it.
 
+![Title screen: Vikram Kadam holds a green notebook beside the Guided Shift and New Shift buttons](docs/images/title.jpg)
+
+| | |
+| --- | --- |
+| ![Front of Mile 47 Dhaba, lit by a string of coloured bulbs](docs/images/dhaba.jpg) | ![Front of Station Road Café, with arches, checked tablecloths and a cake counter](docs/images/cafe.jpg) |
+| **Mile 47 Dhaba.** An evening stop off the highway. Eight checks. | **Station Road Café.** A Mumbai Irani café. Ten checks. |
+| ![The café owner asks: One chai, one bun maska?](docs/images/greeting.jpg) | ![Torchlight on a torn rice sack with droppings and a rat behind it](docs/images/torch-search.jpg) |
+| Every visit opens with a greeting and a licence check. | The dry store is dark. Bring the torch. |
+| ![A paneer sample turns blue beside the test kit: Starch detected](docs/images/starch-test.jpg) | ![The inspection report with the owner offering 2,000 rupees to leave the paneer out](docs/images/report.jpg) |
+| Two quick tests, five seconds each. Blue means starch. | Thirty seconds to sign, and an offer on the table. |
+
 The design is in [spec.md](spec.md). Build progress is in [checklist.md](checklist.md).
 
 ## Run it
