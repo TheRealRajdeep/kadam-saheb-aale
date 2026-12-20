@@ -253,7 +253,10 @@ export class Station {
     this.hand(cup, 0.046);
     const stream = this.mesh(new THREE.CylinderGeometry(0.0021, 0.0015, 1, 10, 1, true), this.liquid(0xe4f2f6, 0.6));
     const rest = V(-0.045, 0.15, 0.2);
-    const pour = V(-0.124, 0.186, 0.085);
+    // The pouring arm comes in from the right so it never covers the vial.
+    const swing = 0.75;
+    cup.rotation.order = 'YZX';
+    const pour = V(-0.205 + 0.081 * Math.cos(swing), 0.186, 0.085 - 0.081 * Math.sin(swing));
     let tilt = 0;
     let level = 0;
     this.behaviours.push(this.reveal(kit), (dt, s) => {
@@ -266,7 +269,7 @@ export class Station {
       water.visible = level > 0.01;
       cup.visible = s.focused && !s.recorded;
       cup.position.lerpVectors(rest, pour, ease(tilt));
-      cup.rotation.z = ease(tilt) * 1.75;
+      cup.rotation.set(0, swing, ease(tilt) * 1.75);
       const lip = 0.136;
       const surface = 0.0155 + 0.066 * level;
       stream.visible = pouring && tilt > 0.85;
@@ -307,7 +310,7 @@ export class Station {
       dropper.visible = s.focused && !s.recorded;
       const press = s.progress !== null ? 1 : 0;
       dropper.position.set(-0.171, 0.047 - press * 0.006, 0.095);
-      dropper.rotation.z = -1.15;
+      dropper.rotation.set(0, 0.45, -1.15, 'YZX');
       if (s.progress !== null) {
         if (!tapped) { tapped = true; this.env.cue('spoon-tap', V(0, 0.05, 0)); }
         const due = Math.floor(p * 6.2);

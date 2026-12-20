@@ -85,6 +85,8 @@ def textures():
     T["spill"] = image_from_array("spill", np.dstack([full(0.30), full(0.15), full(0.05), al * 0.75]))
     T["juice"] = image_from_array("juice", np.dstack([full(0.62), full(0.20), full(0.17), al * 0.62]))
     T["leak"] = image_from_array("leak", np.dstack([full(0.22), full(0.50), full(0.74), al * 0.50]))
+    grain = np.clip((noise(n, 40, 61, 3) - 0.34) * 4, 0, 1) * np.clip((0.95 - blob) / 0.5, 0, 1)
+    T["dust"] = image_from_array("dust", np.dstack([full(0.93), full(0.90), full(0.82), grain * 0.88]))
     T["shadow"] = image_from_array("shadow", np.dstack([full(0), full(0), full(0), np.clip(1 - r, 0, 1) ** 1.6 * 0.8]))
 
     scratch = (noise(n, 60, 33, 2) > 0.62) * 0.3 + c * 0.2
@@ -131,7 +133,7 @@ def materials():
         "leakdrop": pbr("Cleaner drop", (0.06, 0.24, 0.52), 0.05, alpha=0.7),
         "wing": pbr("Fly wing", (0.6, 0.62, 0.6), 0.2, alpha=0.35),
     }
-    for key, name, rough in (("spill", "Curry spill", 0.25), ("juice", "Meat juice", 0.08), ("leak", "Cleaner leak", 0.06), ("shadow", "Contact shadow", 1.0)):
+    for key, name, rough in (("spill", "Curry spill", 0.25), ("juice", "Meat juice", 0.08), ("leak", "Cleaner leak", 0.06), ("shadow", "Contact shadow", 1.0), ("dust", "Flour dust", 0.95)):
         m = M[key] = tex(name, key, rough)
         nt = m.node_tree
         img = next(x for x in nt.nodes if x.type == "TEX_IMAGE")
@@ -244,7 +246,7 @@ def droppings(M, spots, seed=4):
     rnd, out = random.Random(seed), []
     for x, z, n, s in spots:
         for _ in range(n):
-            L, r = rnd.uniform(0.0055, 0.008), rnd.uniform(0.0022, 0.0030)
+            L, r = rnd.uniform(0.0075, 0.0105), rnd.uniform(0.0030, 0.0040)
             o = lathe("dropping", [(0, -L), (r * 0.6, -L * 0.82), (r, -L * 0.3), (r * 1.05, L * 0.3), (r * 0.55, L * 0.85), (0, L)], M["dropping"], steps=8)
             rotate([o], pitch=PI / 2)
             out += place([o], (x + rnd.gauss(0, s), r * 0.95, z + rnd.gauss(0, s)), yaw=rnd.random() * 6)

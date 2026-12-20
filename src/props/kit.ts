@@ -17,7 +17,8 @@ export class PropKit {
   private readonly materials: THREE.Material[] = [];
 
   constructor(source: THREE.Group) {
-    for (const o of source.children) this.groups.set(sourceName(o), o);
+    // Blender adds .001 when a group shares its name with a mesh.
+    for (const o of source.children) this.groups.set(sourceName(o).replace(/\.\d{3}$/, ''), o);
   }
 
   make(name: string, probe: THREE.Texture): PropInstance {

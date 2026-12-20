@@ -60,7 +60,7 @@ def station_pest(M):
             body = cloth_of(right)
             torn, hit = tear(M, body, (0.20, 0.17, 0.12), 0.042, body.data.materials[0])
             objs += torn + [flour_pile(M, (hit[0] - 0.045, 0.001, hit[2] + 0.05), 0.095, 0.034)]
-            objs += droppings(M, [(0.0, 0.04, 9, 0.035), (-0.05, -0.08, 7, 0.03), (0.06, 0.17, 5, 0.03)])
+            objs += droppings(M, [(0.01, 0.05, 13, 0.04), (-0.02, -0.07, 9, 0.03), (0.04, 0.17, 8, 0.04)]) + [decal("dust", (0.02, 0.0018, 0.05), (0.36, 0.42), M["dust"], 0.4)]
         group(f"pest/{state}", objs)
 
     for state in ("clear", "violation"):
@@ -76,7 +76,7 @@ def station_pest(M):
             body = cloth_of(bag)
             torn, hit = tear(M, body, (0.26, 0.08, 0.06), 0.022, body.data.materials[0])
             objs += torn + [flour_pile(M, (hit[0] - 0.03, 0.001, hit[2] + 0.03), 0.065, 0.02)]
-            objs += droppings(M, [(0.02, 0.12, 10, 0.05), (-0.12, 0.03, 7, 0.035), (0.12, 0.22, 4, 0.03)], 6)
+            objs += droppings(M, [(0.02, 0.12, 13, 0.05), (-0.12, 0.05, 8, 0.035), (0.12, 0.22, 8, 0.04)], 6) + [decal("dust", (0.04, 0.0018, 0.12), (0.46, 0.36), M["dust"], 0.3)]
         group(f"pestRack/{state}", objs)
 
 

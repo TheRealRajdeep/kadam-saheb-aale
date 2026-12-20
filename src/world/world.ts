@@ -93,7 +93,7 @@ export class World {
     const [assets, shared] = await Promise.all([this.assets.loadVenue(venue.venue, onProgress), this.assets.loadShared()]);
     this.venue = assets;
     this.scene.add(assets.root);
-    this.renderer.toneMappingExposure = venue.venue === 'dhaba' ? 1.5 : 1.15;
+    this.renderer.toneMappingExposure = venue.venue === 'dhaba' ? 1.5 : 1.25;
     onProgress(0.93, 'Switching the lights on');
 
     const foh = this.probe([0, 1.7, -0.9], 128);

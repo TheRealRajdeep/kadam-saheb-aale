@@ -159,6 +159,7 @@ export class UI {
             <p>Owners may offer ${rupees(RULES.offerAmount)} to leave one finding out. Each time you accept, the chance of being caught rises: ${RULES.auditRisk.map(pct).join(', then ')}. One audit at the end of the shift decides.</p>
             <p class="small">Old furniture is not a violation. Simulated screening and penalties. All venues and cases are fictional.</p>
             <button class="link" data-act="quality" type="button">${this.qualityLabel()}</button>
+            <a href="${asset('credits.txt')}" target="_blank" rel="noopener">Credits</a>
           </section>
         </div>
       </div>`);

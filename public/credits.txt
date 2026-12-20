@@ -1,0 +1,73 @@
+KADAM SAHEB AALE!   /   Source register
+
+Original code, kitchens, evidence props, signage, labels and lighting bakes were made for this game.
+Every sound is synthesised by tools/audio.py. No recordings were used.
+Character portraits were supplied by the project owner.
+
+Added Poly Haven models, CC0 1.0 (https://polyhaven.com/license). Reduced, rescaled, recombined and recompressed. The rat was rigged for this game.
+All Purpose Cleaner  /  Kuutti Siitonen  /  https://polyhaven.com/a/all_purpose_cleaner
+Bananas  /  Alexander Shulha  /  https://polyhaven.com/a/bananas
+Bleach Bottle  /  James Ray Cock  /  https://polyhaven.com/a/bleach_bottle
+Cash Register 01  /  Joe Seabuhr  /  https://polyhaven.com/a/CashRegister_01
+Ceiling Fan  /  Ulan Cabanilla  /  https://polyhaven.com/a/ceiling_fan
+Cleaner Tin 01  /  Tom Phillips  /  https://polyhaven.com/a/cleaner_tin_01
+Clipboard  /  ProgrammerOnCoffee  /  https://polyhaven.com/a/clipboard
+Croissant  /  Greg Zaal, Dario Barresi  /  https://polyhaven.com/a/croissant
+Drain Cleaner  /  James Ray Cock  /  https://polyhaven.com/a/drain_cleaner
+Fish Knife  /  Mateusz Sadek  /  https://polyhaven.com/a/fish_knife
+Food Apple 01  /  Oliver Harries  /  https://polyhaven.com/a/food_apple_01
+Hamburger Buns  /  Alexander Shulha  /  https://polyhaven.com/a/hamburger_buns
+Lemon  /  Kuutti Siitonen  /  https://polyhaven.com/a/lemon
+Metal Trash Can  /  GurJas Studios  /  https://polyhaven.com/a/metal_trash_can
+Multi Cleaner 5 Litre  /  James Ray Cock  /  https://polyhaven.com/a/multi_cleaner_5_litre
+Multi Cleaner Bottle  /  James Ray Cock  /  https://polyhaven.com/a/multi_cleaner_bottle
+Plastic Crate 01  /  PierreB3D  /  https://polyhaven.com/a/plastic_crate_01
+Small Lpg Tank  /  Ulan Cabanilla  /  https://polyhaven.com/a/small_lpg_tank
+Street Rat  /  Sean Buckley  /  https://polyhaven.com/a/street_rat
+Trashbag  /  Benny Weimer  /  https://polyhaven.com/a/trashbag
+Wooden Cutting Board  /  Kuutti Siitonen  /  https://polyhaven.com/a/wooden_cutting_board
+
+Added Poly Haven HDRIs, CC0 1.0. Used for baked light and as a defocused street backdrop.
+Small Rural Road 02  /  Sergej Majboroda  /  https://polyhaven.com/a/small_rural_road_02
+Palermo Sidewalk  /  Andreas Mischok  /  https://polyhaven.com/a/palermo_sidewalk
+
+Fonts, SIL Open Font License 1.1. Licence texts sit beside the files in /fonts.
+Eczar  /  Mukta  /  Courier Prime
+
+Software
+three.js, MIT  /  Basis Universal transcoder, Apache 2.0  /  meshoptimizer, MIT
+
+------------------------------------------------------------
+Supplied asset pack
+------------------------------------------------------------
+ON THE RECORD   /   Source register
+
+Original modeling, layouts, graphics and material work created for this game. The dish prints and vintage Bombay illustration use newly generated artwork. The storefronts, menus, brands and inspection cases are fictional.
+
+Poly Haven materials, models and HDRIs use CC0 1.0. https://polyhaven.com/license
+Geometry was placed, scaled or reduced for scene use. Materials were mapped, recolored or recompressed. Rough Linen also supplies the cloth pattern base.
+
+Asset credits
+Plastic Monobloc Chair 01  /  Kuutti Siitonen  /  https://polyhaven.com/a/plastic_monobloc_chair_01
+Wooden Spoon  /  Ronnie Barter  /  https://polyhaven.com/a/wooden_spoon
+Yellow Onion  /  Kuutti Siitonen  /  https://polyhaven.com/a/yellow_onion
+Food Ginger 01  /  Oliver Harries  /  https://polyhaven.com/a/food_ginger_01
+Food Lime 01  /  Oliver Harries  /  https://polyhaven.com/a/food_lime_01
+Brass Pot 01  /  Rico Cilliers  /  https://polyhaven.com/a/brass_pot_01
+Strawberry Chocolate Cake  /  Kuutti Siitonen  /  https://polyhaven.com/a/strawberry_chocolate_cake
+Carrot Cake  /  Greg Zaal, James Ray Cock  /  https://polyhaven.com/a/carrot_cake
+Dining Chair 02  /  James Ray Cock  /  https://polyhaven.com/a/dining_chair_02
+Rough Linen  /  colormass, Rico Cilliers  /  https://polyhaven.com/a/rough_linen
+Rosewood Veneer 02  /  Jenelle van Heerden  /  https://polyhaven.com/a/rosewood_veneer_02
+Corrugated Iron 02  /  Jenelle van Heerden, Sergej Majboroda  /  https://polyhaven.com/a/corrugated_iron_02
+Yellow Plaster 02  /  Rob Tuytel  /  https://polyhaven.com/a/yellow_plaster_02
+Worn Concrete Floor  /  Dimitrios Savva  /  https://polyhaven.com/a/worn_concrete_floor
+Marble 01  /  Rob Tuytel  /  https://polyhaven.com/a/marble_01
+Marble Mosaic Tiles  /  Amal Kumar  /  https://polyhaven.com/a/marble_mosaic_tiles
+Wood Table Worn  /  Dimitrios Savva, Rico Cilliers  /  https://polyhaven.com/a/wood_table_worn
+Green Metal Rust  /  Rob Tuytel  /  https://polyhaven.com/a/green_metal_rust
+Dark Paneled Wood  /  Dimitrios Savva  /  https://polyhaven.com/a/dark_paneled_wood
+Warm Restaurant  /  Greg Zaal, Jarod Guest  /  https://polyhaven.com/a/warm_restaurant
+Comfy Café  /  Sergej Majboroda  /  https://polyhaven.com/a/comfy_cafe
+
+Rasterized lettering uses DejaVu Sans, DejaVu Serif, DejaVu Sans Mono, Liberation Sans Narrow and Noto Sans Devanagari. The pack distributes rendered labels only.

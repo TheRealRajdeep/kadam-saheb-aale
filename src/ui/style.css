@@ -59,6 +59,7 @@ button.link { border: 0; padding: 6px 0; text-decoration: underline; text-underl
 .cards { display: grid; grid-template-columns: 1.15fr 1fr; gap: 34px; border-top: 1px solid #ffffff2e; padding-top: 14px; }
 .cards h2 { color: var(--marigold); margin-bottom: 6px; }
 .cards p { font-size: 15px; margin-bottom: 8px; }
+.cards a { color: inherit; margin-left: 18px; text-underline-offset: 3px; }
 .controls { columns: 2; column-gap: 24px; font-size: 14.5px; }
 .controls div { display: flex; gap: 8px; padding: 2px 0; break-inside: avoid; }
 .controls dt { font-weight: 700; min-width: 62px; }
@@ -101,9 +102,11 @@ tbody th { white-space: nowrap; font-weight: 700; width: 170px; }
 .bar { position: absolute; top: 14px; left: 18px; right: 120px; display: flex; align-items: flex-start; }
 .where, .state { flex: 1; font-size: 15px; }
 .where b { display: block; font: 600 19px/1.1 Eczar; }
-.state { text-align: right; padding: 4px 14px; }
+.state { text-align: right; padding: 2px 14px; }
 .state .on { color: #ffe09a; }
-.clock { font: 600 44px/1 Eczar; font-variant-numeric: tabular-nums; }
+.clock { font: 600 42px/1 Eczar; font-variant-numeric: tabular-nums; background: #0c1715c7; border-radius: 6px; padding: 8px 16px 2px; }
+.where span, .state span { display: inline-block; background: #0c1715a6; border-radius: 4px; padding: 1px 8px; }
+.keys { background: #0c1715a6; border-radius: 5px; padding: 5px 10px 5px 4px; }
 .clock.low { color: #ffb199; }
 .reticle { position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1.5px #0009; }
 .prompt { position: absolute; left: 50%; top: calc(50% + 38px); transform: translateX(-50%); display: flex; gap: 10px; align-items: center; background: #0c1715cc; border-radius: 6px; padding: 8px 14px 8px 9px; font-size: 18px; font-weight: 500; white-space: nowrap; }
@@ -127,7 +130,7 @@ tbody th { white-space: nowrap; font-weight: 700; width: 170px; }
 .banner.time { background: var(--brick); color: #fff; border: 0; }
 .keys { position: absolute; left: 18px; bottom: 16px; font-size: 14px; opacity: .85; word-spacing: 2px; }
 .keys kbd { margin-left: 8px; padding: 3px 5px 2px; font-size: 12px; }
-.captions { position: absolute; left: 50%; bottom: 52px; transform: translateX(-50%); display: grid; gap: 4px; justify-items: center; font-size: 19px; }
+.captions { position: absolute; left: 50%; bottom: 182px; transform: translateX(-50%); display: grid; gap: 4px; justify-items: center; font-size: 19px; }
 .captions span { background: #000b; padding: 3px 12px; border-radius: 4px; }
 .notebook { position: absolute; inset: 70px auto auto 50%; transform: translateX(-50%); width: min(940px, calc(100% - 40px)); background: var(--paper); color: var(--ink); text-shadow: none; padding: 16px 24px; border-left: 14px solid #24503f; border-radius: 4px; box-shadow: 0 20px 60px #000b; }
 .notebook h2 small { font: 400 15px Mukta; color: var(--soft); }

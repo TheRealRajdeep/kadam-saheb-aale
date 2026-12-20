@@ -357,12 +357,12 @@ def build_cafe(v):
     back += tube_light((0.95, 2.86, -4.2), 1.2, 0, M["Enamel"], GLOW((.93, .97, 1), 14, "Tube glow"))
     zone(front, "FOH")
     zone(back, "BOH")
-    sky(ROOT / ".art/ph_hdri/palermo_sidewalk.hdr", 0.75, 0.6)
+    sky(ROOT / ".art/ph_hdri/palermo_sidewalk.hdr", 1.1, 0.6)
     for x in (-1.56, 1.56):
-        light("POINT", (x, 2.30, 0.03), 34, (1.0, 0.82, 0.6), 0.05)
-    light("AREA", (0, 3.2, -1.3), 100, (1.0, 0.92, 0.8), 2.4, size_y=0.2)
-    light("AREA", (0.95, 2.84, -4.2), 140, (0.90, 0.96, 1.0), 1.1, size_y=0.05)
-    light("AREA", (0.5, 3.4, 6.0), 200, (0.80, 0.90, 1.0), 5, look=(0, 0.8, -1))
+        light("POINT", (x, 2.30, 0.03), 60, (1.0, 0.82, 0.6), 0.05)
+    light("AREA", (0, 3.2, -1.3), 170, (1.0, 0.92, 0.8), 2.4, size_y=0.2)
+    light("AREA", (0.95, 2.84, -4.2), 125, (0.90, 0.96, 1.0), 1.1, size_y=0.05)
+    light("AREA", (0.5, 3.4, 6.0), 420, (0.80, 0.90, 1.0), 5, look=(0, 0.8, -1))
 
 
 FR = {
@@ -377,7 +377,7 @@ def GLOW(color, strength, name):
 
 
 TRI_BUDGET = {"food_lime": 900, "food_ginger": 1400, "yellow_onion": 900, "brass_pot": 1800, "plastic_monobloc": 1900, "dining_chair_02": 5200,
-              "small_lpg": 3200, "plastic_crate": 5000, "plastic_broom": 4200, "strawberry": 9000, "carrot_cake": 6000, "CashRegister": 7000}
+              "small_lpg": 3200, "plastic_crate": 5000, "strawberry": 9000, "carrot_cake": 6000, "CashRegister": 7000}
 
 
 def slim():
